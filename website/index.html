@@ -416,6 +416,34 @@ footer a { color: var(--night-text); }
     </div>
   </section>
 
+  <div class="group-intro" id="other">
+    <div class="wrap">
+      <p class="kicker">Other use cases</p>
+      <p class="glead">Sovereign AI: own the models your agents run on.</p>
+    </div>
+  </div>
+
+  <section id="sovereign-ai">
+    <div class="wrap">
+      <div class="uc-head"><span class="num">Use case 05</span><span class="pill">Emily</span></div>
+      <h2>Replace the frontier model with one you own.</h2>
+      <p class="uc-who"><b>For:</b> teams whose agents send every task to the most expensive model, and pay for it on every call.</p>
+      <div class="uc-cols">
+        <div class="box">
+          <h3>The problem</h3>
+          <p>Your agent works, but every task goes to a frontier model. The bill grows with every user, and you don't own the model.</p>
+          <p>Most tasks are routine. A smaller model trained on your own data could handle them. But finding and training that model takes ML engineers weeks.</p>
+        </div>
+        <div class="box how">
+          <h3>How Emily helps</h3>
+          <p>You give Emily a problem sheet: the task, your data and how to score it. She collects training data from a big model and keeps only the answers that pass your checks. A Monte Carlo tree search then runs hundreds of training experiments. You pick the model that keeps quality while cutting cost and latency, and you get weights and an endpoint you own.</p>
+          <div class="chips"><span class="chip"><b>1</b>Problem sheet</span><span class="chip"><b>2</b>Training data</span><span class="chip"><b>3</b>Search</span><span class="chip"><b>4</b>Pick the trade-off</span><span class="chip"><b>5</b>Ship</span></div>
+        </div>
+      </div>
+      <div class="video" data-video="emily"></div>
+    </div>
+  </section>
+
   <section id="partner">
     <div class="wrap">
       <h2>Become a design partner</h2>
@@ -443,6 +471,7 @@ const VIDEOS = {
   test:  { src: "sia-risk-demo-2026-11-11.mp4",             poster: "poster-risk.jpg",  len: "4:53", title: "SIA Risk: find the risks in your voice agent" },
   code:  { src: "sia-phone-my-ai-2026-11-11.mp4",        poster: "poster-phone-first-2026-11-11.jpg", len: "3:36", title: "SIA Phone: just talk to your agents" },
   any:   { src: "sia-phone-any-text-agent-2026-11-10.mp4",  poster: "poster-any.jpg",   len: "2:56", title: "SIA Phone API: give your agent a phone number" },
+  emily: { src: "emily-demo-2026-11-19.mp4",               poster: "poster-emily.jpg", len: "3:15", title: "Emily: a model you own, at a fraction of the cost" },
 };
 
 document.querySelectorAll("[data-len]").forEach(el => { const v = VIDEOS[el.dataset.len]; if (v) el.textContent = v.len; });
